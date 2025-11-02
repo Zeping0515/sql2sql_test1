@@ -1,0 +1,304 @@
+{
+  "analysis_timestamp": "2025-10-31T21:57:51.645499",
+  "input_files": {
+    "data_dictionary": "D:/university/research/ids_lab/sql_to_sql/database_coding/test1_20251020/what_data_dictionary.json",
+    "schema_file": "D:/university/research/ids_lab/sql_to_sql/database_coding/test1_20251020/complete_schema.sql"
+  },
+  "database_info": {
+    "tables": [
+      {
+        "table_name": "all_browse_conditions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_browse_interventions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_cities",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_conditions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_countries",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_design_outcomes",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_facilities",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_group_types",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_id_information",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_intervention_types",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_interventions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_keywords",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_overall_official_affiliations",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_overall_officials",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_primary_outcome_measures",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_secondary_outcome_measures",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_sponsors",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_states",
+        "column_count": 2
+      },
+      {
+        "table_name": "baseline_counts",
+        "column_count": 7
+      },
+      {
+        "table_name": "baseline_measurements",
+        "column_count": 22
+      },
+      {
+        "table_name": "brief_summaries",
+        "column_count": 3
+      },
+      {
+        "table_name": "browse_conditions",
+        "column_count": 5
+      },
+      {
+        "table_name": "browse_interventions",
+        "column_count": 5
+      },
+      {
+        "table_name": "calculated_values",
+        "column_count": 19
+      },
+      {
+        "table_name": "categories",
+        "column_count": 7
+      },
+      {
+        "table_name": "central_contacts",
+        "column_count": 8
+      },
+      {
+        "table_name": "conditions",
+        "column_count": 4
+      },
+      {
+        "table_name": "countries",
+        "column_count": 4
+      },
+      {
+        "table_name": "design_group_interventions",
+        "column_count": 4
+      },
+      {
+        "table_name": "design_groups",
+        "column_count": 5
+      },
+      {
+        "table_name": "design_outcomes",
+        "column_count": 7
+      },
+      {
+        "table_name": "designs",
+        "column_count": 14
+      },
+      {
+        "table_name": "detailed_descriptions",
+        "column_count": 3
+      },
+      {
+        "table_name": "documents",
+        "column_count": 6
+      },
+      {
+        "table_name": "drop_withdrawals",
+        "column_count": 10
+      },
+      {
+        "table_name": "eligibilities",
+        "column_count": 14
+      },
+      {
+        "table_name": "facilities",
+        "column_count": 10
+      },
+      {
+        "table_name": "facility_contacts",
+        "column_count": 8
+      },
+      {
+        "table_name": "facility_investigators",
+        "column_count": 5
+      },
+      {
+        "table_name": "id_information",
+        "column_count": 7
+      },
+      {
+        "table_name": "intervention_other_names",
+        "column_count": 4
+      },
+      {
+        "table_name": "interventions",
+        "column_count": 5
+      },
+      {
+        "table_name": "ipd_information_types",
+        "column_count": 3
+      },
+      {
+        "table_name": "keywords",
+        "column_count": 4
+      },
+      {
+        "table_name": "links",
+        "column_count": 4
+      },
+      {
+        "table_name": "mesh_headings",
+        "column_count": 4
+      },
+      {
+        "table_name": "mesh_terms",
+        "column_count": 6
+      },
+      {
+        "table_name": "milestones",
+        "column_count": 10
+      },
+      {
+        "table_name": "outcome_analyses",
+        "column_count": 25
+      },
+      {
+        "table_name": "outcome_analysis_groups",
+        "column_count": 5
+      },
+      {
+        "table_name": "outcome_counts",
+        "column_count": 8
+      },
+      {
+        "table_name": "outcome_measurements",
+        "column_count": 21
+      },
+      {
+        "table_name": "outcomes",
+        "column_count": 13
+      },
+      {
+        "table_name": "overall_officials",
+        "column_count": 5
+      },
+      {
+        "table_name": "participant_flows",
+        "column_count": 5
+      },
+      {
+        "table_name": "pending_results",
+        "column_count": 5
+      },
+      {
+        "table_name": "provided_documents",
+        "column_count": 8
+      },
+      {
+        "table_name": "reported_event_totals",
+        "column_count": 9
+      },
+      {
+        "table_name": "reported_events",
+        "column_count": 17
+      },
+      {
+        "table_name": "responsible_parties",
+        "column_count": 8
+      },
+      {
+        "table_name": "result_agreements",
+        "column_count": 7
+      },
+      {
+        "table_name": "result_contacts",
+        "column_count": 7
+      },
+      {
+        "table_name": "result_groups",
+        "column_count": 7
+      },
+      {
+        "table_name": "retractions",
+        "column_count": 5
+      },
+      {
+        "table_name": "search_results",
+        "column_count": 7
+      },
+      {
+        "table_name": "search_term_results",
+        "column_count": 5
+      },
+      {
+        "table_name": "search_terms",
+        "column_count": 5
+      },
+      {
+        "table_name": "sponsors",
+        "column_count": 5
+      },
+      {
+        "table_name": "studies",
+        "column_count": 71
+      },
+      {
+        "table_name": "study_references",
+        "column_count": 5
+      },
+      {
+        "table_name": "study_searches",
+        "column_count": 9
+      }
+    ],
+    "row_counts": {
+      "all_browse_conditions": 441757,
+      "all_browse_interventions": 259720,
+      "all_cities": 499890,
+      "all_conditions": 555722,
+      "all_countries": 499890
+    }
+  },
+  "llm_analysis": "# Comprehensive Clinical Research Analysis of ClinicalTrials.gov Database\n\n## 1. Disease-Specific Cohort Identification\n\n### Pathophysiology-Driven Cohort Selection\n\nWhen identifying patient populations, we must consider disease subtypes, severity markers, and relevant comorbidities that impact treatment response. Here are clinically meaningful SQL queries:\n\n```sql\n-- Identify trials for Type 2 Diabetes with cardiovascular outcome measures\n-- Focus on studies with hard endpoints (MACE, mortality) rather than surrogate markers\nSELECT s.nct_id, s.brief_title, s.phase, s.enrollment, o.outcome_type, o.measure\nFROM studies s\nJOIN outcomes o ON s.nct_id = o.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Type 2 Diabetes%' OR c.name LIKE '%T2DM%')\n)\nAND o.outcome_type IN ('Primary', 'Secondary')\nAND (\n  o.measure LIKE '%Major Adverse Cardiovascular Event%' OR \n  o.measure LIKE '%MACE%' OR \n  o.measure LIKE '%mortality%' OR\n  o.measure LIKE '%cardiovascular death%'\n)\nAND s.study_type = 'Interventional'\nORDER BY s.enrollment DESC;\n```\n\n**Clinical Rationale**: This query identifies trials studying hard cardiovascular outcomes in T2DM, which is crucial given the cardiovascular risk in this population. We exclude observational studies to focus on intervention trials.\n\n### Precision Medicine Cohort Definition\n\n```sql\n-- Identify NSCLC trials targeting specific molecular alterations \n-- with progression-free survival outcomes\nSELECT s.nct_id, s.brief_title, s.phase, i.name AS intervention, \n       o.measure, o.time_frame, e.inclusion_criteria\nFROM studies s\nJOIN interventions i ON s.nct_id = i.nct_id\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN eligibilities e ON s.nct_id = e.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Non-Small Cell Lung Cancer%' OR c.name LIKE '%NSCLC%')\n)\nAND (\n  i.name LIKE '%EGFR%' OR \n  i.name LIKE '%ALK%' OR \n  i.name LIKE '%ROS1%' OR\n  i.name LIKE '%BRAF%'\n)\nAND o.measure LIKE '%Progression-Free Survival%'\nAND s.phase IN ('Phase 2', 'Phase 3')\nORDER BY s.start_date DESC;\n```\n\n**Clinical Rationale**: This targets molecularly defined NSCLC subgroups where PFS is a validated surrogate endpoint for targeted therapies.\n\n## 2. Treatment Pattern Analysis\n\n### Combination Therapy Assessment\n\n```sql\n-- Analyze immunotherapy combination trials in melanoma\n-- Focus on PD-1/PD-L1 based combinations with CTLA-4 or novel agents\nSELECT s.nct_id, s.brief_title, s.phase, \n       STRING_AGG(i.name, ' + ' ORDER BY i.name) AS treatment_combination,\n       d.allocation, d.intervention_model,\n       COUNT(DISTINCT i.name) AS num_interventions\nFROM studies s\nJOIN interventions i ON s.nct_id = i.nct_id\nJOIN designs d ON s.nct_id = d.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Melanoma%' AND c.name NOT LIKE '%Ocular%')\n)\nAND (\n  i.name LIKE '%nivolumab%' OR \n  i.name LIKE '%pembrolizumab%' OR \n  i.name LIKE '%atezolizumab%' OR\n  i.name LIKE '%ipilimumab%' OR\n  i.name LIKE '%relatlimab%'\n)\nAND s.study_type = 'Interventional'\nGROUP BY s.nct_id, s.brief_title, s.phase, d.allocation, d.intervention_model\nHAVING COUNT(DISTINCT i.name) > 1\nORDER BY s.phase, num_interventions DESC;\n```\n\n**Clinical Rationale**: This identifies combination immunotherapy approaches in melanoma, where sequencing and combinations are clinically important.\n\n### Treatment Sequencing Analysis\n\n```sql\n-- Identify trials studying treatment sequences in HER2+ breast cancer\n-- Focusing on adjuvant vs metastatic settings\nSELECT s.nct_id, s.brief_title, s.phase, \n       STRING_AGG(i.name, ' → ' ORDER BY \n         CASE WHEN i.name LIKE '%trastuzumab%' THEN 1\n              WHEN i.name LIKE '%pertuzumab%' THEN 2\n              WHEN i.name LIKE '%T-DM1%' THEN 3\n              WHEN i.name LIKE '%tucatinib%' THEN 4\n              ELSE 5 END) AS treatment_sequence,\n       e.inclusion_criteria\nFROM studies s\nJOIN interventions i ON s.nct_id = i.nct_id\nJOIN eligibilities e ON s.nct_id = e.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%HER2-positive%' AND c.name LIKE '%breast cancer%')\n)\nAND (\n  i.name LIKE '%trastuzumab%' OR \n  i.name LIKE '%pertuzumab%' OR \n  i.name LIKE '%T-DM1%' OR\n  i.name LIKE '%tucatinib%'\n)\nAND s.study_type = 'Interventional'\nGROUP BY s.nct_id, s.brief_title, s.phase, e.inclusion_criteria\nORDER BY s.phase;\n```\n\n**Clinical Rationale**: HER2+ breast cancer has multiple approved agents where sequencing impacts outcomes. This query captures trials studying these sequences.\n\n## 3. Clinical Outcome Assessment\n\n### Composite Endpoint Analysis\n\n```sql\n-- Identify trials using clinically meaningful composite endpoints\n-- in cardiovascular diseases\nSELECT s.nct_id, s.brief_title, s.phase, \n       o.outcome_type, o.measure, o.time_frame,\n       d.primary_purpose\nFROM studies s\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN designs d ON s.nct_id = d.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%heart failure%' OR c.name LIKE '%myocardial infarction%')\n)\nAND o.outcome_type = 'Primary'\nAND (\n  o.measure LIKE '%CV death%' OR \n  o.measure LIKE '%hospitalization%' OR\n  o.measure LIKE '%MACE%' OR\n  o.measure LIKE '%Mortality%'\n)\nAND s.phase IN ('Phase 3', 'Phase 4')\nORDER BY s.start_date DESC;\n```\n\n**Clinical Rationale**: Composite endpoints are standard in CV trials. This identifies trials using clinically validated endpoints.\n\n### Safety Signal Detection\n\n```sql\n-- Analyze safety reporting in CAR-T cell therapy trials\n-- Focusing on CRS and neurotoxicity monitoring\nSELECT s.nct_id, s.brief_title, s.phase, \n       o.measure AS safety_outcome, o.time_frame,\n       e.maximum_age AS max_age_limit,\n       (SELECT COUNT(*) FROM reported_events re \n        WHERE re.nct_id = s.nct_id AND re.event_type = 'Serious') AS serious_events_count\nFROM studies s\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN eligibilities e ON s.nct_id = e.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM interventions i \n  WHERE i.nct_id = s.nct_id \n  AND (i.intervention_type = 'Biological' AND i.name LIKE '%CAR-T%')\n)\nAND (\n  o.measure LIKE '%Cytokine Release Syndrome%' OR \n  o.measure LIKE '%Neurotoxicity%' OR\n  o.measure LIKE '%CRS%' OR\n  o.measure LIKE '%ICANS%'\n)\nAND o.outcome_type = 'Secondary'\nORDER BY s.phase, serious_events_count DESC;\n```\n\n**Clinical Rationale**: CAR-T therapies have unique safety profiles requiring specific monitoring for CRS and neurotoxicity.\n\n## 4. Disease Progression Modeling\n\n### Biomarker-Driven Progression Analysis\n\n```sql\n-- Identify trials incorporating serial biomarker assessment\n-- in Alzheimer's disease with cognitive endpoints\nSELECT s.nct_id, s.brief_title, s.phase, \n       o.measure AS cognitive_endpoint, o.time_frame,\n       (SELECT STRING_AGG(bm.name, ', ') \n        FROM outcome_measurements bm \n        WHERE bm.nct_id = s.nct_id \n        AND bm.param_type = 'Biomarker') AS biomarkers,\n       d.time_perspective\nFROM studies s\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN designs d ON s.nct_id = d.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Alzheimer%' OR c.name LIKE '%Dementia%')\n)\nAND o.measure LIKE '%Cognitive%'\nAND o.outcome_type IN ('Primary', 'Secondary')\nAND EXISTS (\n  SELECT 1 FROM outcome_measurements bm \n  WHERE bm.nct_id = s.nct_id \n  AND bm.param_type = 'Biomarker'\n)\nORDER BY s.phase, o.time_frame DESC;\n```\n\n**Clinical Rationale**: Alzheimer's trials increasingly incorporate biomarker progression alongside cognitive measures.\n\n### Treatment Response Trajectories\n\n```sql\n-- Identify trials with multiple response assessments in AML\n-- Focusing on MRD monitoring and survival outcomes\nSELECT s.nct_id, s.brief_title, s.phase, \n       STRING_AGG(o.measure, '; ' ORDER BY \n         CASE WHEN o.measure LIKE '%Complete Response%' THEN 1\n              WHEN o.measure LIKE '%MRD%' THEN 2\n              WHEN o.measure LIKE '%Survival%' THEN 3\n              ELSE 4 END) AS response_assessments,\n       (SELECT COUNT(DISTINCT om.time_point) \n        FROM outcome_measurements om \n        WHERE om.nct_id = s.nct_id) AS assessment_timepoints\nFROM studies s\nJOIN outcomes o ON s.nct_id = o.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Acute Myeloid Leukemia%' OR c.name LIKE '%AML%')\n)\nAND (\n  o.measure LIKE '%Response%' OR \n  o.measure LIKE '%MRD%' OR\n  o.measure LIKE '%Survival%'\n)\nAND s.phase IN ('Phase 2', 'Phase 3')\nGROUP BY s.nct_id, s.brief_title, s.phase\nHAVING COUNT(DISTINCT o.measure) > 1\nORDER BY assessment_timepoints DESC;\n```\n\n**Clinical Rationale**: AML treatment response requires serial assessment of morphologic, cytogenetic, and molecular responses.\n\n## 5. Specialized Query Sets for Clinical Scenarios\n\n### Scenario 1: Comparative Effectiveness in Autoimmune Diseases\n\n```sql\n-- Compare JAK inhibitors vs biologics in rheumatoid arthritis\n-- Focusing on composite clinical scores and radiographic progression\nSELECT s.nct_id, s.brief_title, \n       CASE \n         WHEN i.name LIKE '%tofacitinib%' OR i.name LIKE '%baricitinib%' THEN 'JAK inhibitor'\n         WHEN i.name LIKE '%adalimumab%' OR i.name LIKE '%infliximab%' THEN 'TNF inhibitor'\n         WHEN i.name LIKE '%rituximab%' THEN 'B-cell therapy'\n         ELSE 'Other' END AS drug_class,\n       o.measure, o.time_frame,\n       d.masking AS blinding,\n       cv.number_of_facilities AS trial_size\nFROM studies s\nJOIN interventions i ON s.nct_id = i.nct_id\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN designs d ON s.nct_id = d.nct_id\nJOIN calculated_values cv ON s.nct_id = cv.nct_id\nWHERE EXISTS (\n  SELECT 1 FROM conditions c \n  WHERE c.nct_id = s.nct_id \n  AND (c.name LIKE '%Rheumatoid Arthritis%' OR c.name LIKE '%RA%')\n)\nAND (\n  (i.name LIKE '%tofacitinib%' OR i.name LIKE '%baricitinib%' OR\n   i.name LIKE '%adalimumab%' OR i.name LIKE '%infliximab%' OR\n   i.name LIKE '%rituximab%')\n)\nAND (\n  o.measure LIKE '%ACR50%' OR \n  o.measure LIKE '%DAS28%' OR\n  o.measure LIKE '%Sharp score%' OR\n  o.measure LIKE '%radiographic progression%'\n)\nAND s.phase IN ('Phase 3', 'Phase 4')\nORDER BY drug_class, o.time_frame;\n```\n\n**Clinical Rationale**: This compares different mechanism classes in RA using validated clinical and radiographic endpoints.\n\n### Scenario 2: Pediatric Oncology Developmental Therapeutics\n\n```sql\n-- Identify early phase pediatric oncology trials\n-- With molecular profiling requirements\nSELECT s.nct_id, s.brief_title, s.phase, \n       STRING_AGG(c.name, '; ') AS conditions,\n       STRING_AGG(i.name, '; ') AS interventions,\n       e.minimum_age, e.maximum_age,\n       (SELECT STRING_AGG(ic.item, '; ') \n        FROM eligibilities ic \n        WHERE ic.nct_id = s.nct_id \n        AND ic.inclusion_criteria LIKE '%molecular%') AS molecular_criteria,\n       d.primary_purpose\nFROM studies s\nJOIN conditions c ON s.nct_id = c.nct_id\nJOIN interventions i ON s.nct_id = i.nct_id\nJOIN eligibilities e ON s.nct_id = e.nct_id\nJOIN designs d ON s.nct_id = d.nct_id\nWHERE s.phase IN ('Phase 1', 'Phase 1/Phase 2')\nAND e.maximum_age != 'N/A'\nAND (\n  e.maximum_age LIKE '%Years%' AND \n  (SPLIT_PART(e.maximum_age, ' ', 1)::integer <= 18 OR\n   e.maximum_age LIKE '%Child%')\n)\nAND e.inclusion_criteria LIKE '%molecular%'\nGROUP BY s.nct_id, s.brief_title, s.phase, e.minimum_age, e.maximum_age, d.primary_purpose\nORDER BY s.phase, e.maximum_age;\n```\n\n**Clinical Rationale**: Targets biomarker-driven early phase trials in pediatric cancers where molecular profiling is increasingly important.\n\n### Scenario 3: Real-World Evidence Generation\n\n```sql\n-- Identify large pragmatic trials with real-world endpoints\nSELECT s.nct_id, s.brief_title, s.phase, \n       s.enrollment, s.study_type,\n       d.allocation, d.primary_purpose,\n       STRING_AGG(o.measure, '; ') AS endpoints,\n       cv.were_results_reported\nFROM studies s\nJOIN designs d ON s.nct_id = d.nct_id\nJOIN outcomes o ON s.nct_id = o.nct_id\nJOIN calculated_values cv ON s.nct_id = cv.nct_id\nWHERE s.study_type = 'Observational [Patient Registry]'\nAND s.enrollment > 1000\nAND (\n  o.measure LIKE '%real-world%' OR\n  o.measure LIKE '%RWE%' OR\n  o.measure LIKE '%healthcare utilization%' OR\n  o.measure LIKE '%quality of life%'\n)\nAND d.time_perspective = 'Prospective'\nGROUP BY s.nct_id, s.brief_title, s.phase, s.enrollment, \n         s.study_type, d.allocation, d.primary_purpose, cv.were_results_reported\nORDER BY s.enrollment DESC;\n```\n\n**Clinical Rationale**: Focuses on large registries collecting real-world outcomes beyond traditional clinical trial endpoints.\n\nThese queries demonstrate how to leverage the ClinicalTrials.gov database for hypothesis-driven clinical research while maintaining focus on medically meaningful variables and relationships. Each query is designed to answer specific clinical questions rather than generate generic descriptive statistics.",
+  "export_info": {}
+}

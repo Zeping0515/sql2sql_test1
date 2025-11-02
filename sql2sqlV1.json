@@ -1,0 +1,29 @@
+{
+  "new_queries": [
+    {
+      "purpose": "Investigate the relationship between trial duration and cardiovascular outcomes in Type 2 Diabetes trials",
+      "sql": "SELECT s.nct_id, s.brief_title, s.phase, s.start_date, s.completion_date, (s.completion_date - s.start_date) AS duration_days, o.title AS outcome_measure FROM ctgov.studies s JOIN ctgov.outcomes o ON s.nct_id = o.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND o.outcome_type IN ('PRIMARY', 'SECONDARY') AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%') AND s.study_type = 'INTERVENTIONAL' AND s.start_date IS NOT NULL AND s.completion_date IS NOT NULL ORDER BY duration_days DESC;",
+      "medical_insight": "This query reveals whether longer-duration trials tend to measure different cardiovascular outcomes than shorter trials, which could inform optimal trial design for capturing meaningful cardiovascular endpoints in diabetes research."
+    },
+    {
+      "purpose": "Analyze geographic distribution of Type 2 Diabetes cardiovascular trials by country",
+      "sql": "SELECT f.country, COUNT(DISTINCT s.nct_id) AS trial_count FROM ctgov.studies s JOIN ctgov.facilities f ON s.nct_id = f.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND EXISTS (SELECT 1 FROM ctgov.outcomes o WHERE o.nct_id = s.nct_id AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%')) AND s.study_type = 'INTERVENTIONAL' GROUP BY f.country ORDER BY trial_count DESC;",
+      "medical_insight": "This query identifies geographic patterns in cardiovascular diabetes research, which may reveal disparities in research focus across different regions and populations."
+    },
+    {
+      "purpose": "Examine the relationship between baseline HbA1c requirements and cardiovascular outcomes in trials",
+      "sql": "SELECT s.nct_id, s.brief_title, e.criteria AS eligibility_criteria, o.title AS outcome_measure FROM ctgov.studies s JOIN ctgov.eligibilities e ON s.nct_id = e.nct_id JOIN ctgov.outcomes o ON s.nct_id = o.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND o.outcome_type IN ('PRIMARY', 'SECONDARY') AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%') AND s.study_type = 'INTERVENTIONAL' AND e.criteria LIKE '%HbA1c%' ORDER BY s.nct_id;",
+      "medical_insight": "This query helps understand how different glycemic control thresholds at study entry may influence the choice of cardiovascular endpoints, potentially revealing important relationships between baseline metabolic control and cardiovascular risk assessment."
+    },
+    {
+      "purpose": "Identify patterns in concomitant medications allowed in Type 2 Diabetes cardiovascular trials",
+      "sql": "SELECT s.nct_id, s.brief_title, d.name AS drug_name, d.type AS drug_type FROM ctgov.studies s JOIN ctgov.design_groups dg ON s.nct_id = dg.nct_id JOIN ctgov.design_group_interventions dgi ON dg.id = dgi.design_group_id JOIN ctgov.interventions i ON dgi.intervention_id = i.id JOIN ctgov.drugs d ON i.id = d.intervention_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND EXISTS (SELECT 1 FROM ctgov.outcomes o WHERE o.nct_id = s.nct_id AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%')) AND s.study_type = 'INTERVENTIONAL' ORDER BY s.nct_id;",
+      "medical_insight": "This query reveals patterns in background therapy allowed during trials, which could help identify potential drug-drug interactions or synergistic effects that might influence cardiovascular outcomes in diabetes patients."
+    },
+    {
+      "purpose": "Analyze temporal trends in cardiovascular outcome measures for Type 2 Diabetes trials",
+      "sql": "SELECT EXTRACT(YEAR FROM s.start_date) AS start_year, o.title AS outcome_measure, COUNT(DISTINCT s.nct_id) AS trial_count FROM ctgov.studies s JOIN ctgov.outcomes o ON s.nct_id = o.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND o.outcome_type IN ('PRIMARY', 'SECONDARY') AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%') AND s.study_type = 'INTERVENTIONAL' AND s.start_date IS NOT NULL GROUP BY start_year, o.title ORDER BY start_year, trial_count DESC;",
+      "medical_insight": "This query reveals how cardiovascular outcome measures in diabetes trials have evolved over time, potentially showing shifts in research priorities or emerging cardiovascular risk factors in the diabetic population."
+    }
+  ]
+}

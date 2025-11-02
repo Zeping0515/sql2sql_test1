@@ -1,0 +1,44 @@
+{
+  "research_topic": "Type 2 Diabetes with Cardiovascular Outcomes",
+  "research_question": "What are the characteristics of clinical trials studying cardiovascular outcomes in Type 2 Diabetes patients?",
+  "medical_rationale": "Cardiovascular disease is the leading cause of mortality in Type 2 Diabetes patients. Understanding the landscape of clinical trials targeting cardiovascular outcomes in this population is crucial for identifying evidence gaps and guiding future research directions.",
+  "queries": [
+    {
+      "purpose": "Identify interventional trials for Type 2 Diabetes with cardiovascular outcome measures",
+      "sql": "SELECT s.nct_id, s.brief_title, s.phase, s.enrollment, o.outcome_type, o.title AS outcome_measure FROM ctgov.studies s JOIN ctgov.outcomes o ON s.nct_id = o.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND o.outcome_type IN ('Primary', 'Secondary') AND (o.title LIKE '%Major Adverse Cardiovascular Event%' OR o.title LIKE '%MACE%' OR o.title LIKE '%mortality%' OR o.title LIKE '%cardiovascular death%') AND s.study_type = 'Interventional' ORDER BY s.enrollment DESC;",
+      "validation": {
+        "is_valid": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "purpose": "Count trials by phase studying cardiovascular outcomes in Type 2 Diabetes",
+      "sql": "SELECT s.phase, COUNT(DISTINCT s.nct_id) AS trial_count FROM ctgov.studies s WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND EXISTS (SELECT 1 FROM ctgov.outcomes o WHERE o.nct_id = s.nct_id AND (o.title LIKE '%Major Adverse Cardiovascular Event%' OR o.title LIKE '%MACE%' OR o.title LIKE '%mortality%' OR o.title LIKE '%cardiovascular death%')) AND s.study_type = 'Interventional' GROUP BY s.phase ORDER BY trial_count DESC;",
+      "validation": {
+        "is_valid": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "purpose": "Analyze intervention types in Type 2 Diabetes cardiovascular outcome trials",
+      "sql": "SELECT i.intervention_type, COUNT(DISTINCT s.nct_id) AS trial_count FROM ctgov.studies s JOIN ctgov.interventions i ON s.nct_id = i.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND EXISTS (SELECT 1 FROM ctgov.outcomes o WHERE o.nct_id = s.nct_id AND (o.title LIKE '%Major Adverse Cardiovascular Event%' OR o.title LIKE '%MACE%' OR o.title LIKE '%mortality%' OR o.title LIKE '%cardiovascular death%')) AND s.study_type = 'Interventional' GROUP BY i.intervention_type ORDER BY trial_count DESC;",
+      "validation": {
+        "is_valid": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "purpose": "Identify most common cardiovascular outcome measures in Type 2 Diabetes trials",
+      "sql": "SELECT o.title AS outcome_measure, COUNT(DISTINCT s.nct_id) AS trial_count FROM ctgov.studies s JOIN ctgov.outcomes o ON s.nct_id = o.nct_id WHERE EXISTS (SELECT 1 FROM ctgov.conditions c WHERE c.nct_id = s.nct_id AND (c.downcase_name LIKE '%type 2 diabetes%' OR c.downcase_name LIKE '%t2dm%')) AND o.outcome_type IN ('Primary', 'Secondary') AND (o.title LIKE '%cardiovascular%' OR o.title LIKE '%heart%' OR o.title LIKE '%stroke%') AND s.study_type = 'Interventional' GROUP BY o.title ORDER BY trial_count DESC LIMIT 10;",
+      "validation": {
+        "is_valid": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ],
+  "all_queries_valid": true
+}

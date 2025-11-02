@@ -1,0 +1,304 @@
+{
+  "analysis_timestamp": "2025-10-31T18:22:28.889426",
+  "input_files": {
+    "data_dictionary": "D:/university/research/ids_lab/sql_to_sql/database_coding/test1_20251020/what_data_dictionary.json",
+    "schema_file": "D:/university/research/ids_lab/sql_to_sql/database_coding/test1_20251020/complete_schema.sql"
+  },
+  "database_info": {
+    "tables": [
+      {
+        "table_name": "all_browse_conditions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_browse_interventions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_cities",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_conditions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_countries",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_design_outcomes",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_facilities",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_group_types",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_id_information",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_intervention_types",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_interventions",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_keywords",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_overall_official_affiliations",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_overall_officials",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_primary_outcome_measures",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_secondary_outcome_measures",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_sponsors",
+        "column_count": 2
+      },
+      {
+        "table_name": "all_states",
+        "column_count": 2
+      },
+      {
+        "table_name": "baseline_counts",
+        "column_count": 7
+      },
+      {
+        "table_name": "baseline_measurements",
+        "column_count": 22
+      },
+      {
+        "table_name": "brief_summaries",
+        "column_count": 3
+      },
+      {
+        "table_name": "browse_conditions",
+        "column_count": 5
+      },
+      {
+        "table_name": "browse_interventions",
+        "column_count": 5
+      },
+      {
+        "table_name": "calculated_values",
+        "column_count": 19
+      },
+      {
+        "table_name": "categories",
+        "column_count": 7
+      },
+      {
+        "table_name": "central_contacts",
+        "column_count": 8
+      },
+      {
+        "table_name": "conditions",
+        "column_count": 4
+      },
+      {
+        "table_name": "countries",
+        "column_count": 4
+      },
+      {
+        "table_name": "design_group_interventions",
+        "column_count": 4
+      },
+      {
+        "table_name": "design_groups",
+        "column_count": 5
+      },
+      {
+        "table_name": "design_outcomes",
+        "column_count": 7
+      },
+      {
+        "table_name": "designs",
+        "column_count": 14
+      },
+      {
+        "table_name": "detailed_descriptions",
+        "column_count": 3
+      },
+      {
+        "table_name": "documents",
+        "column_count": 6
+      },
+      {
+        "table_name": "drop_withdrawals",
+        "column_count": 10
+      },
+      {
+        "table_name": "eligibilities",
+        "column_count": 14
+      },
+      {
+        "table_name": "facilities",
+        "column_count": 10
+      },
+      {
+        "table_name": "facility_contacts",
+        "column_count": 8
+      },
+      {
+        "table_name": "facility_investigators",
+        "column_count": 5
+      },
+      {
+        "table_name": "id_information",
+        "column_count": 7
+      },
+      {
+        "table_name": "intervention_other_names",
+        "column_count": 4
+      },
+      {
+        "table_name": "interventions",
+        "column_count": 5
+      },
+      {
+        "table_name": "ipd_information_types",
+        "column_count": 3
+      },
+      {
+        "table_name": "keywords",
+        "column_count": 4
+      },
+      {
+        "table_name": "links",
+        "column_count": 4
+      },
+      {
+        "table_name": "mesh_headings",
+        "column_count": 4
+      },
+      {
+        "table_name": "mesh_terms",
+        "column_count": 6
+      },
+      {
+        "table_name": "milestones",
+        "column_count": 10
+      },
+      {
+        "table_name": "outcome_analyses",
+        "column_count": 25
+      },
+      {
+        "table_name": "outcome_analysis_groups",
+        "column_count": 5
+      },
+      {
+        "table_name": "outcome_counts",
+        "column_count": 8
+      },
+      {
+        "table_name": "outcome_measurements",
+        "column_count": 21
+      },
+      {
+        "table_name": "outcomes",
+        "column_count": 13
+      },
+      {
+        "table_name": "overall_officials",
+        "column_count": 5
+      },
+      {
+        "table_name": "participant_flows",
+        "column_count": 5
+      },
+      {
+        "table_name": "pending_results",
+        "column_count": 5
+      },
+      {
+        "table_name": "provided_documents",
+        "column_count": 8
+      },
+      {
+        "table_name": "reported_event_totals",
+        "column_count": 9
+      },
+      {
+        "table_name": "reported_events",
+        "column_count": 17
+      },
+      {
+        "table_name": "responsible_parties",
+        "column_count": 8
+      },
+      {
+        "table_name": "result_agreements",
+        "column_count": 7
+      },
+      {
+        "table_name": "result_contacts",
+        "column_count": 7
+      },
+      {
+        "table_name": "result_groups",
+        "column_count": 7
+      },
+      {
+        "table_name": "retractions",
+        "column_count": 5
+      },
+      {
+        "table_name": "search_results",
+        "column_count": 7
+      },
+      {
+        "table_name": "search_term_results",
+        "column_count": 5
+      },
+      {
+        "table_name": "search_terms",
+        "column_count": 5
+      },
+      {
+        "table_name": "sponsors",
+        "column_count": 5
+      },
+      {
+        "table_name": "studies",
+        "column_count": 71
+      },
+      {
+        "table_name": "study_references",
+        "column_count": 5
+      },
+      {
+        "table_name": "study_searches",
+        "column_count": 9
+      }
+    ],
+    "row_counts": {
+      "all_browse_conditions": 441757,
+      "all_browse_interventions": 259720,
+      "all_cities": 499890,
+      "all_conditions": 555722,
+      "all_countries": 499890
+    }
+  },
+  "llm_analysis": "# Comprehensive Analysis of ClinicalTrials.gov Database Research Opportunities\n\n## 1. Disease Research Opportunities\n\n### Most Extensively Studied Conditions:\n- **Cardiovascular diseases**: Likely well-represented given their global burden (query `browse_conditions` for MeSH terms like \"Hypertension\", \"Coronary Artery Disease\")\n- **Oncology**: Cancer trials typically dominate clinical research (search for \"%neoplasm%\" or specific cancer types)\n- **Metabolic disorders**: Diabetes and obesity-related trials are prevalent\n- **Neurological conditions**: Alzheimer's, Parkinson's, and multiple sclerosis studies are common\n\n### Conditions with Richest Data:\n- **Chronic diseases** with long study durations and multiple outcome measures\n- **Conditions with standardized endpoints** (e.g., HbA1c for diabetes, tumor response in cancer)\n- **Diseases with active drug development pipelines** (evidenced by intervention counts)\n\n### Under-Researched Areas:\n```sql\n-- Identify conditions with few studies relative to disease burden\nSELECT bc.mesh_term, COUNT(DISTINCT s.nct_id) as study_count\nFROM browse_conditions bc\nJOIN studies s ON bc.nct_id = s.nct_id\nGROUP BY bc.mesh_term\nORDER BY study_count ASC\nLIMIT 20;\n```\n\n## 2. Research Areas Analysis\n\n### Primary Research Domains:\n- **Drug efficacy**: Abundant in interventional studies (check `study_type` column)\n- **Safety studies**: Available in reported_events tables\n- **Comparative effectiveness**: Look for studies with active comparators\n- **Device trials**: Filter by intervention type\n\n### Therapeutic Areas with Potential:\n- **Precision medicine**: Studies with biomarker data (query `designs` for biomarker-related terms)\n- **Rare diseases**: Filter for small enrollment studies\n- **Behavioral interventions**: Growing area with unique methodological challenges\n\n### Common Study Designs:\n```sql\n-- Breakdown of study designs\nSELECT study_type, COUNT(*) as count\nFROM studies\nGROUP BY study_type\nORDER BY count DESC;\n```\n\n## 3. Predictive Modeling Potential\n\n### Viable Predictive Models:\n1. **Study completion prediction**:\n   - Features: study phase, enrollment, sponsor type, condition\n   - Target: actual completion vs planned completion date\n\n2. **Results reporting likelihood**:\n   - Features: study characteristics, sponsor, country\n   - Target: were_results_reported from calculated_values\n\n3. **Patient recruitment success**:\n   - Features: study design, eligibility criteria, number of sites\n   - Target: actual vs planned enrollment\n\n### Key ML Features:\n- Study duration and phase\n- Sponsor type (industry vs academic)\n- Number of facilities\n- Eligibility criteria complexity\n\n### Limitations:\n- Missing outcome data for many studies\n- Heterogeneous data quality\n- Potential reporting biases\n\n## 4. Clinically Significant Research Opportunities\n\n### Impactful Research Questions:\n- **Treatment landscape analysis**: What interventions are most commonly studied for specific conditions?\n- **Trial efficiency**: What factors correlate with timely completion and results reporting?\n- **Safety signals**: Are there patterns in adverse event reporting across drug classes?\n\n### Meta-Analysis Opportunities:\n```sql\n-- Identify conditions with multiple RCTs suitable for meta-analysis\nSELECT c.name, COUNT(DISTINCT s.nct_id) as rct_count\nFROM conditions c\nJOIN studies s ON c.nct_id = s.nct_id\nWHERE s.study_type = 'Interventional'\nGROUP BY c.name\nHAVING COUNT(DISTINCT s.nct_id) > 10\nORDER BY rct_count DESC;\n```\n\n### Real-World Evidence Support:\n- Linkage between trial eligibility criteria and real-world populations\n- Comparison of trial outcomes vs observational data\n\n## 5. Recommended SQL Queries\n\n### 1. Disease Focus Analysis\n```sql\n-- Top 10 most studied conditions with trial characteristics\nSELECT \n  bc.mesh_term as condition,\n  COUNT(DISTINCT s.nct_id) as trial_count,\n  AVG(s.enrollment) as avg_enrollment,\n  ROUND(AVG(EXTRACT(DAY FROM (s.completion_date - s.start_date))/30.44),1) as avg_duration_months,\n  COUNT(DISTINCT CASE WHEN cv.were_results_reported THEN s.nct_id END) as results_reported_count\nFROM browse_conditions bc\nJOIN studies s ON bc.nct_id = s.nct_id\nLEFT JOIN calculated_values cv ON s.nct_id = cv.nct_id\nGROUP BY bc.mesh_term\nORDER BY trial_count DESC\nLIMIT 10;\n```\n\n### 2. Sponsor Performance Analysis\n```sql\n-- Sponsor performance metrics\nSELECT \n  sp.name as sponsor,\n  COUNT(DISTINCT s.nct_id) as trial_count,\n  ROUND(AVG(s.enrollment)) as avg_enrollment,\n  ROUND(100.0 * COUNT(DISTINCT CASE WHEN cv.were_results_reported THEN s.nct_id END) / COUNT(DISTINCT s.nct_id),1) as pct_results_reported,\n  ROUND(AVG(EXTRACT(DAY FROM (s.completion_date - s.start_date))/30.44),1) as avg_duration_months\nFROM sponsors sp\nJOIN studies s ON sp.nct_id = s.nct_id\nLEFT JOIN calculated_values cv ON s.nct_id = cv.nct_id\nWHERE sp.lead_or_collaborator = 'lead'\nGROUP BY sp.name\nHAVING COUNT(DISTINCT s.nct_id) > 10\nORDER BY pct_results_reported DESC;\n```\n\n### 3. Adverse Event Analysis\n```sql\n-- Adverse event patterns by intervention type\nSELECT \n  i.intervention_type,\n  COUNT(DISTINCT re.nct_id) as trials_with_events,\n  SUM(re.subjects_affected) as total_affected,\n  SUM(re.subjects_at_risk) as total_at_risk,\n  ROUND(100.0 * SUM(re.subjects_affected) / SUM(re.subjects_at_risk),2) as pct_affected\nFROM interventions i\nJOIN reported_events re ON i.nct_id = re.nct_id\nWHERE re.event_type = 'Adverse Event'\nGROUP BY i.intervention_type\nORDER BY total_affected DESC;\n```\n\n### 4. Study Design Trends\n```sql\n-- Evolution of study designs over time\nSELECT \n  EXTRACT(YEAR FROM start_date) as year,\n  study_type,\n  COUNT(*) as trial_count,\n  ROUND(AVG(enrollment)) as avg_enrollment\nFROM studies\nWHERE start_date >= '2010-01-01'\nGROUP BY EXTRACT(YEAR FROM start_date), study_type\nORDER BY year, trial_count DESC;\n```\n\n### 5. Predictive Modeling Data Extraction\n```sql\n-- Dataset for completion prediction model\nSELECT \n  s.nct_id,\n  s.phase,\n  s.enrollment,\n  s.study_type,\n  d.allocation,\n  d.intervention_model,\n  sp.name as lead_sponsor,\n  sp.agency_class as sponsor_type,\n  cv.number_of_facilities,\n  EXTRACT(DAY FROM (s.completion_date - s.start_date)) as actual_duration_days,\n  s.primary_completion_date,\n  s.completion_date,\n  CASE WHEN s.completion_date > s.primary_completion_date THEN 1 ELSE 0 END as delayed\nFROM studies s\nJOIN designs d ON s.nct_id = d.nct_id\nJOIN sponsors sp ON s.nct_id = sp.nct_id AND sp.lead_or_collaborator = 'lead'\nJOIN calculated_values cv ON s.nct_id = cv.nct_id\nWHERE s.completion_date IS NOT NULL\nAND s.primary_completion_date IS NOT NULL\nAND s.start_date IS NOT NULL;\n```\n\nThese analyses provide actionable insights into the research potential of the ClinicalTrials.gov database while addressing performance considerations through proper table joins and filtering.",
+  "export_info": {}
+}
